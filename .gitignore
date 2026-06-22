@@ -1,0 +1,13 @@
+# Ignore raw data datasets
+*.csv
+*.xlsx
+*.json
+*.parquet
+
+# Ignore Python environment and cache files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Ignore VS Code workspace settings
+.vscode/
